@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 312 | 130 | 179 | 3 |
+| 313 | 130 | 180 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 145 |
+| 1 days | 9 days | 146 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-17 | 1 |
 | 2026-07-28 | 1 |
 | 2026-08-04 | 1 |
 | 2026-08-14 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-11-20 | 2 |
 | 2026-11-21 | 1 |
 | 2026-11-26 | 2 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
@@ -40,9 +40,9 @@ Contains topicwise list of solved problems.
 | Two Pointers | 52 | 17% |
 | Sorting | 49 | 16% |
 | Math | 46 | 15% |
+| Depth-First Search | 37 | 12% |
 | Dynamic Programming | 37 | 12% |
-| Depth-First Search | 36 | 12% |
-| Breadth-First Search | 34 | 11% |
+| Breadth-First Search | 35 | 11% |
 | Stack | 29 | 9% |
 
 ## Topics
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 34 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 35 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
@@ -71,10 +71,10 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 14 |
 | [Counting Sort](Topics/counting-sort/) | 5 |
 | [Data Stream](Topics/data-stream/) | 4 |
-| [Depth-First Search](Topics/depth-first-search/) | 36 |
+| [Depth-First Search](Topics/depth-first-search/) | 37 |
 | [Design](Topics/design/) | 15 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 3 |
-| [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
+| [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -83,7 +83,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
 | [Game Theory](Topics/game-theory/) | 3 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
-| [Graph Theory](Topics/graph/) | 19 |
+| [Graph Theory](Topics/graph/) | 20 |
 | [Greedy](Topics/greedy/) | 28 |
 | [Hash Table](Topics/hash-table/) | 61 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 13 |
@@ -124,7 +124,7 @@ Contains topicwise list of solved problems.
 | [Sweep Line](Topics/sweep-line/) | 1 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
-| [Topological Sort](Topics/topological-sort/) | 4 |
+| [Topological Sort](Topics/topological-sort/) | 5 |
 | [Treap](Topics/treap/) | 1 |
 | [Tree](Topics/tree/) | 24 |
 | [Trie](Topics/trie/) | 5 |
