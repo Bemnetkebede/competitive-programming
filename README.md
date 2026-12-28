@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 313 | 130 | 180 | 3 |
+| 314 | 130 | 181 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 146 |
+| 1 days | 9 days | 147 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-28 | 1 |
 | 2026-08-04 | 1 |
 | 2026-08-14 | 1 |
 | 2026-10-21 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-11-21 | 1 |
 | 2026-11-26 | 2 |
 | 2026-12-23 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
@@ -40,9 +40,9 @@ Contains topicwise list of solved problems.
 | Two Pointers | 52 | 17% |
 | Sorting | 49 | 16% |
 | Math | 46 | 15% |
-| Depth-First Search | 37 | 12% |
+| Depth-First Search | 38 | 12% |
 | Dynamic Programming | 37 | 12% |
-| Breadth-First Search | 35 | 11% |
+| Breadth-First Search | 36 | 11% |
 | Stack | 29 | 9% |
 
 ## Topics
@@ -57,12 +57,12 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 25 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 9 |
-| [Binary Tree](Topics/binary-tree/) | 22 |
+| [Binary Tree](Topics/binary-tree/) | 23 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 35 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 36 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 14 |
 | [Counting Sort](Topics/counting-sort/) | 5 |
 | [Data Stream](Topics/data-stream/) | 4 |
-| [Depth-First Search](Topics/depth-first-search/) | 37 |
+| [Depth-First Search](Topics/depth-first-search/) | 38 |
 | [Design](Topics/design/) | 15 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 3 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 2 |
@@ -126,7 +126,7 @@ Contains topicwise list of solved problems.
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 5 |
 | [Treap](Topics/treap/) | 1 |
-| [Tree](Topics/tree/) | 24 |
+| [Tree](Topics/tree/) | 25 |
 | [Trie](Topics/trie/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 53 |
 | [Union-Find](Topics/union-find/) | 10 |
