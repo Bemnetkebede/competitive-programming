@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-28T06:35:24.492Z",
+  "updatedAt": "2026-12-28T07:24:48.781Z",
   "problems": [
     {
       "frontendId": "94",
@@ -124,6 +124,26 @@
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.py",
           "sha": "09deefa136e00f90872e05c4b1d90c94c4503ffd",
           "lastSyncedAt": "2026-11-06T07:47:37.659Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "129",
+      "title": "Sum Root to Leaf Numbers",
+      "slug": "sum-root-to-leaf-numbers",
+      "problemName": "0129-sum-root-to-leaf-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-root-to-leaf-numbers/",
+      "folderPath": "0129-sum-root-to-leaf-numbers/",
+      "readmePath": "0129-sum-root-to-leaf-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0129-sum-root-to-leaf-numbers.py",
+          "path": "0129-sum-root-to-leaf-numbers/0129-sum-root-to-leaf-numbers.py",
+          "sha": "3f3cfe7c84463beb6b4628390139d04231e7a44d",
+          "lastSyncedAt": "2026-12-28T07:24:48.781Z"
         }
       ]
     },
