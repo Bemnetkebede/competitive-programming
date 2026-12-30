@@ -5,7 +5,7 @@
     "name": "Lowest Common Ancestor",
     "tagId": "70204"
   },
-  "updatedAt": "2026-11-06T12:23:44.891Z",
+  "updatedAt": "2026-12-30T07:57:46.854Z",
   "problems": [
     {
       "frontendId": "235",
@@ -24,6 +24,26 @@
           "path": "0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.py",
           "sha": "64d2dbdc7cb559ebceac7537ca68bada8461a6f8",
           "lastSyncedAt": "2026-11-06T12:23:44.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1123",
+      "title": "Lowest Common Ancestor of Deepest Leaves",
+      "slug": "lowest-common-ancestor-of-deepest-leaves",
+      "problemName": "1123-lowest-common-ancestor-of-deepest-leaves",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves/",
+      "folderPath": "1123-lowest-common-ancestor-of-deepest-leaves/",
+      "readmePath": "1123-lowest-common-ancestor-of-deepest-leaves/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1123-lowest-common-ancestor-of-deepest-leaves.py",
+          "path": "1123-lowest-common-ancestor-of-deepest-leaves/1123-lowest-common-ancestor-of-deepest-leaves.py",
+          "sha": "4eb2e49185c248a27775d15e9d7ca98a5fdc798f",
+          "lastSyncedAt": "2026-12-30T07:57:46.854Z"
         }
       ]
     }
