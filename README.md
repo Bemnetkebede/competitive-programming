@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 314 | 130 | 181 | 3 |
+| 317 | 130 | 184 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 147 |
+| 1 days | 9 days | 148 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-04 | 1 |
 | 2026-08-14 | 1 |
 | 2026-10-21 | 1 |
 | 2026-10-22 | 2 |
@@ -28,21 +27,22 @@ Contains topicwise list of solved problems.
 | 2026-11-21 | 1 |
 | 2026-11-26 | 2 |
 | 2026-12-23 | 1 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 3 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 179 | 57% |
-| String | 71 | 23% |
-| Hash Table | 60 | 19% |
-| Two Pointers | 52 | 17% |
-| Sorting | 49 | 16% |
+| Array | 180 | 57% |
+| String | 71 | 22% |
+| Hash Table | 61 | 19% |
+| Two Pointers | 52 | 16% |
+| Sorting | 49 | 15% |
 | Math | 46 | 15% |
-| Depth-First Search | 38 | 12% |
+| Depth-First Search | 41 | 13% |
+| Breadth-First Search | 38 | 12% |
 | Dynamic Programming | 37 | 12% |
-| Breadth-First Search | 36 | 11% |
 | Stack | 29 | 9% |
 
 ## Topics
@@ -50,19 +50,19 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 180 |
+| [Array](Topics/array/) | 181 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
-| [Binary Lifting](Topics/binary-lifting/) | 1 |
+| [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 25 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 9 |
-| [Binary Tree](Topics/binary-tree/) | 23 |
+| [Binary Tree](Topics/binary-tree/) | 25 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 36 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 38 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
@@ -71,13 +71,13 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 14 |
 | [Counting Sort](Topics/counting-sort/) | 5 |
 | [Data Stream](Topics/data-stream/) | 4 |
-| [Depth-First Search](Topics/depth-first-search/) | 38 |
+| [Depth-First Search](Topics/depth-first-search/) | 41 |
 | [Design](Topics/design/) | 15 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 3 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
-| [DP on Trees](Topics/dp-on-trees/) | 1 |
+| [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 37 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
@@ -85,7 +85,7 @@ Contains topicwise list of solved problems.
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 20 |
 | [Greedy](Topics/greedy/) | 28 |
-| [Hash Table](Topics/hash-table/) | 61 |
+| [Hash Table](Topics/hash-table/) | 62 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 13 |
 | [Hungarian Algorithm](Topics/hungarian-algorithm/) | 1 |
 | [Interactive](Topics/interactive/) | 1 |
@@ -94,9 +94,9 @@ Contains topicwise list of solved problems.
 | [Linked List](Topics/linked-list/) | 21 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 1 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
-| [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
+| [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 2 |
 | [Math](Topics/math/) | 46 |
-| [Matrix](Topics/matrix/) | 21 |
+| [Matrix](Topics/matrix/) | 22 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 3 |
 | [Minimax](Topics/minimax-algorithm/) | 2 |
@@ -126,9 +126,9 @@ Contains topicwise list of solved problems.
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 5 |
 | [Treap](Topics/treap/) | 1 |
-| [Tree](Topics/tree/) | 25 |
+| [Tree](Topics/tree/) | 27 |
 | [Trie](Topics/trie/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 53 |
-| [Union-Find](Topics/union-find/) | 10 |
+| [Union-Find](Topics/union-find/) | 11 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
 <!---LeetHub Summary End-->
