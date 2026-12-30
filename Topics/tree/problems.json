@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-30T10:32:45.890Z",
+  "updatedAt": "2026-12-30T10:45:13.973Z",
   "problems": [
     {
       "frontendId": "94",
@@ -143,7 +143,7 @@
           "filename": "0110-balanced-binary-tree.py",
           "path": "0110-balanced-binary-tree/0110-balanced-binary-tree.py",
           "sha": "6d75970c7f1c5751feede3db534e252b1b1dfb51",
-          "lastSyncedAt": "2026-12-30T10:32:45.890Z"
+          "lastSyncedAt": "2026-12-30T10:45:13.973Z"
         }
       ]
     },
