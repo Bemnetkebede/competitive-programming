@@ -5,8 +5,28 @@
     "name": "DP on Trees",
     "tagId": "71152"
   },
-  "updatedAt": "2026-11-06T12:23:16.825Z",
+  "updatedAt": "2026-12-30T07:57:46.854Z",
   "problems": [
+    {
+      "frontendId": "1123",
+      "title": "Lowest Common Ancestor of Deepest Leaves",
+      "slug": "lowest-common-ancestor-of-deepest-leaves",
+      "problemName": "1123-lowest-common-ancestor-of-deepest-leaves",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves/",
+      "folderPath": "1123-lowest-common-ancestor-of-deepest-leaves/",
+      "readmePath": "1123-lowest-common-ancestor-of-deepest-leaves/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1123-lowest-common-ancestor-of-deepest-leaves.py",
+          "path": "1123-lowest-common-ancestor-of-deepest-leaves/1123-lowest-common-ancestor-of-deepest-leaves.py",
+          "sha": "4eb2e49185c248a27775d15e9d7ca98a5fdc798f",
+          "lastSyncedAt": "2026-12-30T07:57:46.854Z"
+        }
+      ]
+    },
     {
       "frontendId": "1373",
       "title": "Maximum Sum BST in Binary Tree",
