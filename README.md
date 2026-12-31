@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 319 | 132 | 184 | 3 |
+| 320 | 132 | 185 | 3 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-28 | 3 |
 | 2026-12-30 | 2 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
@@ -40,10 +40,10 @@ Contains topicwise list of solved problems.
 | Two Pointers | 52 | 16% |
 | Sorting | 49 | 15% |
 | Math | 46 | 14% |
-| Depth-First Search | 43 | 13% |
+| Depth-First Search | 44 | 14% |
 | Breadth-First Search | 38 | 12% |
 | Dynamic Programming | 37 | 12% |
-| Stack | 29 | 9% |
+| Tree | 30 | 9% |
 
 ## Topics
 
@@ -56,8 +56,8 @@ Contains topicwise list of solved problems.
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 25 |
-| [Binary Search Tree](Topics/binary-search-tree/) | 9 |
-| [Binary Tree](Topics/binary-tree/) | 27 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 10 |
+| [Binary Tree](Topics/binary-tree/) | 28 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 14 |
 | [Counting Sort](Topics/counting-sort/) | 5 |
 | [Data Stream](Topics/data-stream/) | 4 |
-| [Depth-First Search](Topics/depth-first-search/) | 43 |
+| [Depth-First Search](Topics/depth-first-search/) | 44 |
 | [Design](Topics/design/) | 15 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 3 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 2 |
@@ -126,7 +126,7 @@ Contains topicwise list of solved problems.
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 5 |
 | [Treap](Topics/treap/) | 1 |
-| [Tree](Topics/tree/) | 29 |
+| [Tree](Topics/tree/) | 30 |
 | [Trie](Topics/trie/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 53 |
 | [Union-Find](Topics/union-find/) | 11 |
