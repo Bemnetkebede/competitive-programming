@@ -5,8 +5,28 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-11-06T12:26:08.882Z",
+  "updatedAt": "2026-12-31T16:31:54.171Z",
   "problems": [
+    {
+      "frontendId": "99",
+      "title": "Recover Binary Search Tree",
+      "slug": "recover-binary-search-tree",
+      "problemName": "0099-recover-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/recover-binary-search-tree/",
+      "folderPath": "0099-recover-binary-search-tree/",
+      "readmePath": "0099-recover-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0099-recover-binary-search-tree.py",
+          "path": "0099-recover-binary-search-tree/0099-recover-binary-search-tree.py",
+          "sha": "012023b3392341b199c93be8a22f8d680589dd2c",
+          "lastSyncedAt": "2026-12-31T16:31:54.171Z"
+        }
+      ]
+    },
     {
       "frontendId": "108",
       "title": "Convert Sorted Array to Binary Search Tree",
