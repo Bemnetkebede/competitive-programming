@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-30T10:45:13.973Z",
+  "updatedAt": "2026-12-31T12:28:43.433Z",
   "problems": [
     {
       "frontendId": "94",
@@ -304,6 +304,26 @@
           "path": "0515-find-largest-value-in-each-tree-row/0515-find-largest-value-in-each-tree-row.py",
           "sha": "e1bf5ca6a5fcb82800899aff964cd0c8bba8f1ee",
           "lastSyncedAt": "2026-11-06T07:48:55.077Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "543",
+      "title": "Diameter of Binary Tree",
+      "slug": "diameter-of-binary-tree",
+      "problemName": "0543-diameter-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/",
+      "folderPath": "0543-diameter-of-binary-tree/",
+      "readmePath": "0543-diameter-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0543-diameter-of-binary-tree.py",
+          "path": "0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.py",
+          "sha": "53376b147435d5c866be1384ba95648c2cb7bb3a",
+          "lastSyncedAt": "2026-12-31T12:28:43.433Z"
         }
       ]
     },
