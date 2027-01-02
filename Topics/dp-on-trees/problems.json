@@ -5,7 +5,7 @@
     "name": "DP on Trees",
     "tagId": "71152"
   },
-  "updatedAt": "2026-12-31T12:28:43.433Z",
+  "updatedAt": "2027-01-02T18:00:13.874Z",
   "problems": [
     {
       "frontendId": "543",
@@ -23,7 +23,7 @@
           "filename": "0543-diameter-of-binary-tree.py",
           "path": "0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.py",
           "sha": "53376b147435d5c866be1384ba95648c2cb7bb3a",
-          "lastSyncedAt": "2026-12-31T12:28:43.433Z"
+          "lastSyncedAt": "2027-01-02T18:00:13.874Z"
         }
       ]
     },
