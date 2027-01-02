@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-06T12:27:04.366Z",
+  "updatedAt": "2027-01-02T07:57:05.337Z",
   "problems": [
     {
       "frontendId": "3",
@@ -144,6 +144,26 @@
           "path": "0071-simplify-path/0071-simplify-path.py",
           "sha": "8f5aac35fca648b1844b05b4faba418284dd2256",
           "lastSyncedAt": "2026-11-06T12:13:12.245Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "79",
+      "title": "Word Search",
+      "slug": "word-search",
+      "problemName": "0079-word-search",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+      "folderPath": "0079-word-search/",
+      "readmePath": "0079-word-search/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0079-word-search.py",
+          "path": "0079-word-search/0079-word-search.py",
+          "sha": "50677943a35de15d12b282f73062cb83270f45ee",
+          "lastSyncedAt": "2027-01-02T07:57:05.337Z"
         }
       ]
     },
