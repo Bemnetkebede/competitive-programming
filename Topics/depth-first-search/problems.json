@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2027-01-02T07:57:45.965Z",
+  "updatedAt": "2027-01-02T17:47:21.419Z",
   "problems": [
     {
       "frontendId": "79",
@@ -424,6 +424,26 @@
           "path": "0463-island-perimeter/0463-island-perimeter.py",
           "sha": "c1408ebfe00df234412045d6e9808aff8009c3a0",
           "lastSyncedAt": "2026-12-21T10:03:44.918Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "501",
+      "title": "Find Mode in Binary Search Tree",
+      "slug": "find-mode-in-binary-search-tree",
+      "problemName": "0501-find-mode-in-binary-search-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-mode-in-binary-search-tree/",
+      "folderPath": "0501-find-mode-in-binary-search-tree/",
+      "readmePath": "0501-find-mode-in-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0501-find-mode-in-binary-search-tree.py",
+          "path": "0501-find-mode-in-binary-search-tree/0501-find-mode-in-binary-search-tree.py",
+          "sha": "b31b195b576aba7f10b653bcd0663853b304c984",
+          "lastSyncedAt": "2027-01-02T17:47:21.419Z"
         }
       ]
     },
