@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2027-01-02T17:58:55.580Z",
+  "updatedAt": "2027-01-02T17:59:21.686Z",
   "problems": [
     {
       "frontendId": "94",
@@ -483,7 +483,7 @@
           "filename": "0872-leaf-similar-trees.py",
           "path": "0872-leaf-similar-trees/0872-leaf-similar-trees.py",
           "sha": "861fcb6c51643a68517712822cedfe6208a4b61f",
-          "lastSyncedAt": "2027-01-02T07:57:22.707Z"
+          "lastSyncedAt": "2027-01-02T17:59:21.686Z"
         }
       ]
     },
