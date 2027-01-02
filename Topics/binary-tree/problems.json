@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2027-01-02T17:47:21.419Z",
+  "updatedAt": "2027-01-02T17:58:55.580Z",
   "problems": [
     {
       "frontendId": "94",
@@ -343,7 +343,7 @@
           "filename": "0501-find-mode-in-binary-search-tree.py",
           "path": "0501-find-mode-in-binary-search-tree/0501-find-mode-in-binary-search-tree.py",
           "sha": "b31b195b576aba7f10b653bcd0663853b304c984",
-          "lastSyncedAt": "2027-01-02T17:47:21.419Z"
+          "lastSyncedAt": "2027-01-02T17:58:55.580Z"
         }
       ]
     },
