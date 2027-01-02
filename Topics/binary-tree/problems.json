@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2027-01-02T17:59:29.226Z",
+  "updatedAt": "2027-01-02T17:59:39.310Z",
   "problems": [
     {
       "frontendId": "94",
@@ -224,6 +224,26 @@
           "path": "0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.py",
           "sha": "939ddfcb1f4cf398ab71677acdac6c7397aa12c4",
           "lastSyncedAt": "2026-11-06T07:49:25.626Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "226",
+      "title": "Invert Binary Tree",
+      "slug": "invert-binary-tree",
+      "problemName": "0226-invert-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/",
+      "folderPath": "0226-invert-binary-tree/",
+      "readmePath": "0226-invert-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0226-invert-binary-tree.py",
+          "path": "0226-invert-binary-tree/0226-invert-binary-tree.py",
+          "sha": "99de5488de34b474018a6645defb9b2929490a70",
+          "lastSyncedAt": "2027-01-02T17:59:39.310Z"
         }
       ]
     },
