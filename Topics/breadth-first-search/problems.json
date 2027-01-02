@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-30T09:05:24.900Z",
+  "updatedAt": "2027-01-02T07:57:33.999Z",
   "problems": [
     {
       "frontendId": "100",
@@ -224,6 +224,26 @@
           "path": "0399-evaluate-division/0399-evaluate-division.py",
           "sha": "580c7115cfede29c981ac806bbeb03d5cfa5a056",
           "lastSyncedAt": "2026-11-06T12:27:04.366Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "404",
+      "title": "Sum of Left Leaves",
+      "slug": "sum-of-left-leaves",
+      "problemName": "0404-sum-of-left-leaves",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-left-leaves/",
+      "folderPath": "0404-sum-of-left-leaves/",
+      "readmePath": "0404-sum-of-left-leaves/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0404-sum-of-left-leaves.py",
+          "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.py",
+          "sha": "32929304ddc6ffeae10e2718974ac87851b33e6c",
+          "lastSyncedAt": "2027-01-02T07:57:33.999Z"
         }
       ]
     },
