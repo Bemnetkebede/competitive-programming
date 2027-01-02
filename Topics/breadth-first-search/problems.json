@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2027-01-02T07:57:45.965Z",
+  "updatedAt": "2027-01-02T17:59:29.226Z",
   "problems": [
     {
       "frontendId": "100",
@@ -263,7 +263,7 @@
           "filename": "0404-sum-of-left-leaves.py",
           "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.py",
           "sha": "32929304ddc6ffeae10e2718974ac87851b33e6c",
-          "lastSyncedAt": "2027-01-02T07:57:33.999Z"
+          "lastSyncedAt": "2027-01-02T17:59:29.226Z"
         }
       ]
     },
