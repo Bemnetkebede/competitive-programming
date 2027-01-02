@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2027-01-02T17:59:39.310Z",
+  "updatedAt": "2027-01-02T17:59:52.395Z",
   "problems": [
     {
       "frontendId": "79",
@@ -124,6 +124,26 @@
           "path": "0110-balanced-binary-tree/0110-balanced-binary-tree.py",
           "sha": "6d75970c7f1c5751feede3db534e252b1b1dfb51",
           "lastSyncedAt": "2026-12-30T10:32:45.890Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "112",
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "problemName": "0112-path-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum/",
+      "folderPath": "0112-path-sum/",
+      "readmePath": "0112-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0112-path-sum.py",
+          "path": "0112-path-sum/0112-path-sum.py",
+          "sha": "57655ec4a768acdd0eb2d8dda1497540ecccc38f",
+          "lastSyncedAt": "2027-01-02T17:59:52.395Z"
         }
       ]
     },
