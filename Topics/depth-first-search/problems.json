@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2027-01-02T07:57:05.337Z",
+  "updatedAt": "2027-01-02T07:57:22.707Z",
   "problems": [
     {
       "frontendId": "79",
@@ -692,6 +692,26 @@
           "path": "0851-loud-and-rich/0851-loud-and-rich.py",
           "sha": "7e02ed0e6314d9f3425105bc397892c933828f0d",
           "lastSyncedAt": "2026-11-06T12:26:28.559Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "872",
+      "title": "Leaf-Similar Trees",
+      "slug": "leaf-similar-trees",
+      "problemName": "0872-leaf-similar-trees",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/leaf-similar-trees/",
+      "folderPath": "0872-leaf-similar-trees/",
+      "readmePath": "0872-leaf-similar-trees/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0872-leaf-similar-trees.py",
+          "path": "0872-leaf-similar-trees/0872-leaf-similar-trees.py",
+          "sha": "861fcb6c51643a68517712822cedfe6208a4b61f",
+          "lastSyncedAt": "2027-01-02T07:57:22.707Z"
         }
       ]
     },
